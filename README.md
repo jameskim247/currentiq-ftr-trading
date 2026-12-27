@@ -2,28 +2,31 @@
 
 # Transmission rights across seven U.S. power markets
 
-**Seven separate simulated trading records** · [Download the directory](data/markets.csv) · [CurrentIQ](https://currentiq.app/)
+**Simulated results · January 2023 – November 2026**  
+ISO-NE ends in August 2026. MISO includes a provisional November funding deduction.
 
-Choose a market to see how the strategy performed, what it assumes about auction awards, and which delivery months remain provisional. Each link follows the latest version in that market’s public repository.
+Each market has one strategy and its own modeled capital. Results include modeled auction execution and settlement charges. Historical selection and uncertain auction capacity can overstate future returns.
 
-| Market | Product | Track record | Results in USD | Research |
-|:---|:---|:---|:---|:---|
-| CAISO | CRR | [Overview](https://github.com/jameskim247/caiso-crr-paper-track-record) | [Monthly](https://github.com/jameskim247/caiso-crr-paper-track-record/blob/main/data/core/monthly.csv) · [Daily](https://github.com/jameskim247/caiso-crr-paper-track-record/blob/main/data/core/daily.csv) · [Annual](https://github.com/jameskim247/caiso-crr-paper-track-record/blob/main/data/core/summary.csv) | [Brief](https://github.com/jameskim247/caiso-crr-paper-track-record/blob/main/data/docs/currentiq-caiso-crr-investor-brief.pdf) |
-| ERCOT | CRR | [Overview](https://github.com/jameskim247/ercot-crr-paper-track-record) | [Monthly](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/data/core/monthly.csv) · [Daily](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/data/core/daily.csv) · [Annual](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/data/core/summary.csv) | [Brief](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/data/docs/currentiq-ercot-crr-investor-brief.pdf) |
-| ISO-NE | FTR | [Overview](https://github.com/jameskim247/isone-ftr-paper-track-record) | [Monthly](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/core/monthly.csv) · [Daily](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/core/daily.csv) · [Annual](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/core/summary.csv) | [Brief](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/docs/currentiq-isone-ftr-investor-brief.pdf) |
-| MISO | FTR | [Overview](https://github.com/jameskim247/miso-ftr-paper-track-record) | [Monthly](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/data/core/monthly.csv) · [Daily](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/data/core/daily.csv) · [Annual](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/data/core/summary.csv) | [Brief](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/data/docs/currentiq-miso-ftr-investor-brief.pdf) |
-| NYISO | TCC | [Overview](https://github.com/jameskim247/nyiso-tcc-paper-track-record) | [Monthly](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/core/monthly.csv) · [Daily](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/core/daily.csv) · [Annual](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/core/summary.csv) | [Brief](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/docs/currentiq-nyiso-tcc-investor-brief.pdf) |
-| PJM | FTR | [Overview](https://github.com/jameskim247/pjm-ftr-paper-track-record) | [Monthly](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/core/monthly.csv) · [Daily](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/core/daily.csv) · [Annual](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/core/summary.csv) | [Brief](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/docs/currentiq-pjm-ftr-investor-brief.pdf) |
-| SPP | TCR | [Overview](https://github.com/jameskim247/spp-tcr-paper-track-record) | [Monthly](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/data/core/monthly.csv) · [Daily](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/data/core/daily.csv) · [Annual](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/data/core/summary.csv) | [Brief](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/data/docs/currentiq-spp-tcr-investor-brief.pdf) |
+[Monthly results](data/product-monthly.csv) · [Market directory](data/markets.csv) · [Methodology](methodology.md) · [Day-ahead trading](https://github.com/jameskim247/currentiq-power-trading)
 
-## Reading the records
+## All seven products
 
-The products are financial transmission rights (FTR), congestion revenue rights (CRR), transmission congestion contracts (TCC) and transmission congestion rights (TCR). Their auction calendars, credit requirements and payout rules differ.
+| Market | Months | P&L / year | Sharpe | ROC | Max month-end drawdown | Downloads |
+| :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| [CAISO CRR](https://github.com/jameskim247/caiso-crr-paper-track-record) | 47 | $1,162,255 | 3.15 | 61.17% | −$93,628 | [Monthly](https://github.com/jameskim247/caiso-crr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/caiso-crr-paper-track-record/blob/main/investor-brief.pdf) |
+| [ERCOT CRR](https://github.com/jameskim247/ercot-crr-paper-track-record) | 47 | $1,514,459 | 2.54 | 36.88% | −$325,319 | [Monthly](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/investor-brief.pdf) |
+| [SPP TCR](https://github.com/jameskim247/spp-tcr-paper-track-record) | 47 | $1,054,588 | 2.79 | 36.37% | −$189,319 | [Monthly](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/investor-brief.pdf) |
+| [MISO FTR](https://github.com/jameskim247/miso-ftr-paper-track-record) | 47 | $883,665 | 2.05 | 26.78% | −$428,618 | [Monthly](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/investor-brief.pdf) |
+| [PJM FTR](https://github.com/jameskim247/pjm-ftr-paper-track-record) | 47 | $1,141,248 | 1.98 | 29.26% | −$490,593 | [Monthly](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/investor-brief.pdf) |
+| [NYISO TCC](https://github.com/jameskim247/nyiso-tcc-paper-track-record) | 47 | $761,781 | 2.03 | 25.78% | −$175,763 | [Monthly](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/investor-brief.pdf) |
+| [ISO-NE FTR](https://github.com/jameskim247/isone-ftr-paper-track-record) | 44 | $438,759 | 3.10 | 36.56% | −$95,512 | [Monthly](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/investor-brief.pdf) |
 
-- **Monthly** shows results by delivery period. The annual table includes a full-period total.
-- **Daily** shows the path of simulated profit and drawdown. Delivery accruals can differ from cash settlement dates.
-- **Brief** describes the market and assumptions. Read the linked repository’s current disclosures alongside the figures. A provisional entry can change when official data arrive.
+Annualized P&L and return on capital (ROC) use each market’s available months. Drawdowns use month-end balances. Intramonth losses can be larger. Select a market for annual results, methodology and the full record.
 
-These records are hypothetical. The underlying strategies were developed using historical data. Execution, market capacity, costs and required capital may differ in live trading. Each record stands on its own. No combined portfolio return is presented.
+## How the markets moved together
 
-[Day-ahead power trading](https://github.com/jameskim247/currentiq-power-trading) · [Contact CurrentIQ](mailto:info@currentiq.app)
+![Correlation of historical monthly P&L across all seven products](assets/product-correlation.png)
+
+The comparison uses the 44 months with complete coverage in all seven markets. Low correlation can coexist with large simultaneous losses. [Download correlations](data/product-correlation.csv)
+
+[Contact CurrentIQ](mailto:info@currentiq.app) · [CurrentIQ](https://currentiq.app/)
