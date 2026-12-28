@@ -9,6 +9,8 @@ Each market has one strategy and its own modeled capital. Results include modele
 
 [Monthly results](data/product-monthly.csv) · [Market directory](data/markets.csv) · [Methodology](methodology.md) · [Day-ahead trading](https://github.com/jameskim247/currentiq-power-trading)
 
+> **PJM under review · December 28, 2026.** Part of the historical order selection used information not available at bid time. A corrected replay is in progress.
+
 ## All seven products
 
 | Market | Months | P&L / year | Sharpe | ROC | Max month-end drawdown | Downloads |
