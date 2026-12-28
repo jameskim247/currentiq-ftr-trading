@@ -17,11 +17,13 @@ Each market has a separate capital budget. Results include modeled auction execu
 | [ERCOT CRR](https://github.com/jameskim247/ercot-crr-paper-track-record) | 47 | $1,514,459 | 2.54 | 36.88% | −$325,319 | [Monthly](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/investor-brief.pdf) |
 | [SPP TCR](https://github.com/jameskim247/spp-tcr-paper-track-record) | 47 | $1,054,588 | 2.79 | 36.37% | −$189,319 | [Monthly](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/investor-brief.pdf) |
 | [MISO FTR](https://github.com/jameskim247/miso-ftr-paper-track-record) | 47 | $883,665 | 2.05 | 26.78% | −$428,618 | [Monthly](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/investor-brief.pdf) |
-| [PJM FTR](https://github.com/jameskim247/pjm-ftr-paper-track-record) | 47 | $1,104,135 | 1.94 | 28.31% | −$491,461 | [Monthly](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/investor-brief.pdf) |
+| [PJM FTR](https://github.com/jameskim247/pjm-ftr-paper-track-record) | 47 | $1,088,863 | 1.88 | 23.67% | −$491,736 | [Monthly](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/investor-brief.pdf) |
 | [NYISO TCC](https://github.com/jameskim247/nyiso-tcc-paper-track-record) | 47 | $722,001 | 2.09 | 26.60% | −$168,704 | [Monthly](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/investor-brief.pdf) |
 | [ISO-NE FTR](https://github.com/jameskim247/isone-ftr-paper-track-record) | 44 | $438,759 | 3.10 | 36.56% | −$95,512 | [Monthly](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/investor-brief.pdf) |
 
 Annualized P&L and return on capital (ROC) use each market’s available months. Drawdowns use month-end balances. Intramonth losses can be larger. Each market’s monthly CSV includes a decision ID for the archived orders behind each result.
+
+**PJM does not qualify for deployment.** Its 23.67% return on $4.6M of modeled capital falls below 25%. It also misses the [congestion loss and statistical limits](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/methodology.md#capital-and-stress).
 
 ## How the markets moved together
 
