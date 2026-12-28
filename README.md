@@ -9,7 +9,7 @@ Each market has one strategy and its own modeled capital. Results include modele
 
 [Monthly results](data/product-monthly.csv) · [Market directory](data/markets.csv) · [Methodology](methodology.md) · [Day-ahead trading](https://github.com/jameskim247/currentiq-power-trading)
 
-> **PJM under review · December 28, 2026.** Part of the historical order selection used information not available at bid time. A corrected replay is in progress.
+> **PJM correction · December 28, 2026.** Rebuilding historical decisions with dated inputs reduced simulated annual profit. The [updated study](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/methodology.md) fails the historical shock and multiple-testing checks. Its original $3.9M budget gives 28.31% ROC. The $4.6M indicated by the shock rule gives 24.00%.
 
 ## All seven products
 
@@ -19,7 +19,7 @@ Each market has one strategy and its own modeled capital. Results include modele
 | [ERCOT CRR](https://github.com/jameskim247/ercot-crr-paper-track-record) | 47 | $1,514,459 | 2.54 | 36.88% | −$325,319 | [Monthly](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/ercot-crr-paper-track-record/blob/main/investor-brief.pdf) |
 | [SPP TCR](https://github.com/jameskim247/spp-tcr-paper-track-record) | 47 | $1,054,588 | 2.79 | 36.37% | −$189,319 | [Monthly](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/spp-tcr-paper-track-record/blob/main/investor-brief.pdf) |
 | [MISO FTR](https://github.com/jameskim247/miso-ftr-paper-track-record) | 47 | $883,665 | 2.05 | 26.78% | −$428,618 | [Monthly](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/miso-ftr-paper-track-record/blob/main/investor-brief.pdf) |
-| [PJM FTR](https://github.com/jameskim247/pjm-ftr-paper-track-record) | 47 | $1,141,248 | 1.98 | 29.26% | −$490,593 | [Monthly](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/investor-brief.pdf) |
+| [PJM FTR](https://github.com/jameskim247/pjm-ftr-paper-track-record) | 47 | $1,104,135 | 1.94 | 28.31% | −$491,461 | [Monthly](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/investor-brief.pdf) |
 | [NYISO TCC](https://github.com/jameskim247/nyiso-tcc-paper-track-record) | 47 | $722,001 | 2.09 | 26.60% | −$168,704 | [Monthly](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/investor-brief.pdf) |
 | [ISO-NE FTR](https://github.com/jameskim247/isone-ftr-paper-track-record) | 44 | $438,759 | 3.10 | 36.56% | −$95,512 | [Monthly](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/investor-brief.pdf) |
 
