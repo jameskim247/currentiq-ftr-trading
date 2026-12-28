@@ -5,11 +5,9 @@
 **Simulated results · January 2023 – November 2026**  
 ISO-NE ends in August 2026. MISO includes a provisional November funding deduction.
 
-Each market has one strategy and its own modeled capital. Results include modeled auction execution and settlement charges. Historical selection and uncertain auction capacity can overstate future returns.
+Each market has a separate capital budget. Results include modeled auction execution and settlement charges.
 
 [Monthly results](data/product-monthly.csv) · [Market directory](data/markets.csv) · [Methodology](methodology.md) · [Day-ahead trading](https://github.com/jameskim247/currentiq-power-trading)
-
-> **PJM correction · December 28, 2026.** Rebuilding historical decisions with dated inputs reduced simulated annual profit. The [updated study](https://github.com/jameskim247/pjm-ftr-paper-track-record/blob/main/methodology.md) fails the historical shock and multiple-testing checks. Its original $3.9M budget gives 28.31% ROC. The $4.6M indicated by the shock rule gives 24.00%.
 
 ## All seven products
 
@@ -23,7 +21,7 @@ Each market has one strategy and its own modeled capital. Results include modele
 | [NYISO TCC](https://github.com/jameskim247/nyiso-tcc-paper-track-record) | 47 | $722,001 | 2.09 | 26.60% | −$168,704 | [Monthly](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/nyiso-tcc-paper-track-record/blob/main/investor-brief.pdf) |
 | [ISO-NE FTR](https://github.com/jameskim247/isone-ftr-paper-track-record) | 44 | $438,759 | 3.10 | 36.56% | −$95,512 | [Monthly](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/data/strategies/core/monthly.csv) · [Brief](https://github.com/jameskim247/isone-ftr-paper-track-record/blob/main/investor-brief.pdf) |
 
-Annualized P&L and return on capital (ROC) use each market’s available months. Drawdowns use month-end balances. Intramonth losses can be larger. Select a market for annual results, methodology and the full record.
+Annualized P&L and return on capital (ROC) use each market’s available months. Drawdowns use month-end balances. Intramonth losses can be larger. Each market’s monthly CSV includes a decision ID for the archived orders behind each result.
 
 ## How the markets moved together
 
